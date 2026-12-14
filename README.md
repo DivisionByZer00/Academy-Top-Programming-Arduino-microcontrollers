@@ -509,7 +509,7 @@ Plus 0x02 Minus 0x98 1 0x30 2 0x18 3 0x7A 4 0x10
 - LED предупреждения: D4 -> резистор 220 Ом -> анод, катод -> GND.
 - Для вариантов со звуком пассивный buzzer: сигнал -> D8, второй вывод -> GND.
 - Библиотеки: DHT sensor library (Adafruit) и LiquidCrystal I2C. В Wokwi добавь их через Library Manager проекта, в Arduino IDE через Sketch -> Include Library -> Manage Libraries.
-- Serial Monitor: 9600.  
+- Serial Monitor: 9600.
 Как менять температуру в Wokwi: во время симуляции кликни по DHT22, появятся ползунки температуры и влажности.
 
 **Общая логика (для всех треков с DHT):**
